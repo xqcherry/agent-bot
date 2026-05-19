@@ -1,0 +1,14 @@
+[project]
+name = "agent-core"
+version = "0.1.0"
+description = "Transport-neutral Agent Core service for NoneBot bridge integration"
+requires-python = ">=3.11"
+dependencies = [
+  "websockets>=12.0",
+]
+
+[project.scripts]
+agent-core = "agent_core.app:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
