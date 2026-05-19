@@ -1,0 +1,5 @@
+agent_core_ws_url = "ws://127.0.0.1:8765"
+group_prefixes = ["/", "-"]
+allow_private = true
+allow_groups = []
+superusers = []

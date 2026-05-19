@@ -1,0 +1,13 @@
+[agent_core]
+host = "127.0.0.1"
+port = 8765
+openai_base_url = "https://api.openai.com/v1"
+openai_model = "gpt-4o-mini"
+system_prompt = "You are a concise assistant connected to NoneBot tools."
+sqlite_path = "agent-core.sqlite3"
+mcp_ws_url = "ws://127.0.0.1:8766"
+max_tool_rounds = 4
+turn_timeout_seconds = 120
+tool_timeout_seconds = 30
+mcp_timeout_seconds = 30
+superusers = []
