@@ -1,0 +1,2 @@
+-r agent-core/requirements.txt
+-r nonebot-agent-bridge/requirements.txt
