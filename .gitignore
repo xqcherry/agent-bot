@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# IDE
+.idea/
+
+# Runtime data
+*.sqlite3
+agent-core.sqlite3
